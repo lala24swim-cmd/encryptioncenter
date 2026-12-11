@@ -1,0 +1,45 @@
+name: job-hunter-env
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_package_managers: true
+    allowed_hosts:
+      # ATS and job boards
+      - boards.greenhouse.io
+      - job-boards.greenhouse.io
+      - jobs.lever.co
+      - jobs.ashbyhq.com
+      - apply.workable.com
+      - www.linkedin.com
+      - www.indeed.com
+      - www.glassdoor.com
+      - builtin.com
+      - www.builtinnyc.com
+      - www.mediabistro.com
+      - www.entertainmentcareers.net
+      - www.workinentertainment.com
+      - www.themuse.com
+      # Employers (widen after reading the first run's blocked-host notes)
+      - www.disneycareers.com
+      - jobs.disneycareers.com
+      - careers.wbd.com
+      - jobs.nbcuniversal.com
+      - careers.nbcunews.com
+      - jobs.netflix.com
+      - www.paramount.com
+      - jobs.paramount.com
+      - www.sonymusic.com
+      - careers.sony.com
+      - careers.wmg.com
+      - www.nytco.com
+      - careers.nytimes.com
+      - www.condenast.com
+      - careers.hearst.com
+      - www.vox.com
+      - www.vice.com
+      - careers.spotify.com
+      - www.lifeatspotify.com
+      - jobs.warnermediagroup.com
+      - careers.ea.com
+      - careers.take2games.com

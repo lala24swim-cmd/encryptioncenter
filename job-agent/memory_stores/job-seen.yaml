@@ -1,0 +1,2 @@
+name: job-hunter-seen
+description: Postings the job hunter has already reported (seen.json, keyed by employer, title and location). Read it before searching, skip anything listed, and update it at the end of every run.
