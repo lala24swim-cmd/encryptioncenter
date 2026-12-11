@@ -9,7 +9,7 @@ schedule:
   timezone: America/New_York
 budget:
   type: limit
-  max_list_cost: {amount: "600", currency: USD}
+  max_list_cost: {amount: "1000", currency: USD}
 resources:
   - {type: file, file_id: FILE_ID_PM_RESUME, mount_path: /master-pm.docx}
   - {type: file, file_id: FILE_ID_CONTENT_RESUME, mount_path: /master-content.pdf}
