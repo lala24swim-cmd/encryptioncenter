@@ -30,6 +30,6 @@ Commit `claude-lock.json` after the applies.
 
 ## Notes
 
-- Spend cap: $10 per run while measuring (lower it to ~1.5x your heaviest run once you have a few) (`budget` in the deployment). A run that hits it pauses; raise it if shortlists come back thin.
+- Spend cap: $5 per run (`budget` in the deployment). A run that hits it pauses until you raise the cap. Check `usage.list_cost` on the first sessions and adjust.
 - `allowed_hosts` in `environments/job-hunter.yaml` limits which sites the agent can read. If a run reports blocked hosts, add them and re-apply.
 - Edit `agents/job-hunter.md` to change targets, then `ant apply` again.
